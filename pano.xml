@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" appversion="7.0.2" apprev="19911">
+  <panorama id="node1" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node1" datetime="" latitude="" title="INGRESO" author="" tags="Recorrido_Vr" longitude="">
+      <mapcoords y="-1.09863" y_floorplan_percent="59.2593" x_floorplan_percent="49.7778" x="0.922852" mapid="PlantaBaja"/>
+    </userdata>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="16.38" use3D="0" url="{node4}" target="76.7/-8.4/92.4" pan="-30.48" description="" id="Point_pasillo" customimagewidth="40" customimage="media/maximizar_1-15.png" customimageheight="40" distance3D="228.601" skinid="ht_node" title="PASILLO PA"/>
+      <hotspot fov="10" tilt="-7.06" use3D="0" url="{node2}" target="" pan="-336.54" description="" id="Point01" customimagewidth="40" customimage="media/Boton4.png" customimageheight="40" distance3D="228.601" skinid="ht_node" title="SALA"/>
+      <hotspot fov="10" tilt="-4.77" use3D="0" url="{node3}" target="" pan="-9.29" description="" id="Point02" customimagewidth="40" customimage="media/Boton4-8.png" customimageheight="40" distance3D="228.601" skinid="ht_node" title="COCINA"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node2" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fov="20" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="145" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node2" datetime="" latitude="" title="SALA" author="" tags="Recorrido_Vr" longitude="">
+      <mapcoords y="-0.609741" y_floorplan_percent="32.8889" x_floorplan_percent="36.7407" x="0.681152" mapid="PlantaBaja"/>
+    </userdata>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-0.19" use3D="0" url="{node3}" target="" pan="-7.25" description="" id="Point01" customimagewidth="40" customimage="media/Boton4-16.png" customimageheight="40" distance3D="228.601" skinid="ht_node" title="COCINA"/>
+      <hotspot fov="10" tilt="-2.74" use3D="0" url="{node1}" target="" pan="-58.59" description="" id="Point02" customimagewidth="30" customimage="media/maximizar_1-73.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="INGRESO"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node3" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node3" datetime="" latitude="" title="COCINA" author="" tags="Recorrido_Vr" longitude="">
+      <mapcoords y="-0.565796" y_floorplan_percent="30.5185" x_floorplan_percent="62.2222" x="1.15356" mapid="PlantaBaja"/>
+    </userdata>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-2.8" use3D="0" url="{node1}" target="" pan="-132.73" description="" id="Point01" customimagewidth="30" customimage="media/maximizar_1-46.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="INGRESO"/>
+      <hotspot fov="10" tilt="-3.57" use3D="0" url="{node2}" target="" pan="-185.96" description="" id="Point02" customimagewidth="30" customimage="media/maximizar_1-52.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="SALA"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node4" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node4" datetime="" latitude="" title="PASILLO PA" author="" tags="Recorrido_Vr" longitude=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-1.75" use3D="0" url="{node8}" target="" pan="-277.54" description="" id="Point04" customimagewidth="40" customimage="media/maximizar_1-5.png" customimageheight="40" distance3D="228.601" skinid="ht_node" title="ROOF GARDEN"/>
+      <hotspot fov="10" tilt="-5.09" use3D="0" url="{node7}" target="" pan="-254.44" description="" id="Point03" customimagewidth="30" customimage="media/maximizar_1.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="RECAMARA PPAL"/>
+      <hotspot fov="10" tilt="-7.2" use3D="0" url="{node5}" target="" pan="-128.71" description="" id="Point02" customimagewidth="30" customimage="media/maximizar_1-58.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="RECAMARA 02"/>
+      <hotspot fov="10" tilt="-16.39" use3D="0" url="{node6}" target="" pan="-308.47" description="" id="Point05" customimagewidth="40" customimage="media/Boton4-23.png" customimageheight="40" distance3D="228.601" skinid="ht_node" title="RECAMARA 03"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node5" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node5" datetime="" latitude="" title="RECAMARA 02" author="" tags="Recorrido_Vr" longitude=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-14.85" use3D="0" url="{node4}" target="" pan="-133.41" description="" id="Point01" customimagewidth="30" customimage="media/maximizar_1-63.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="PASILLO PA"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node6" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node6" datetime="" latitude="" title="RECAMARA 03" author="" tags="Recorrido_Vr" longitude=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-5.71" use3D="0" url="{node4}" target="" pan="-116.26" description="" id="Point01" customimagewidth="30" customimage="media/maximizar_1-67.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="PASILLO PA"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node7" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node7" datetime="" latitude="" title="RECAMARA PPAL" author="" tags="Recorrido_Vr" longitude=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-11.73" use3D="0" url="{node4}" target="" pan="-206.78" description="" id="Point01" customimagewidth="30" customimage="media/maximizar_1-70.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="PASILLO PA"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node8" hideabout="1">
+    <input levelingroll="0" leveltilesize="510" height="1625" levelingpitch="0" levelbiashidpi="1.000" levelbias="0.400" overlap="1" width="1625" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="1625" preload="0" width="1625" predecode="0"/>
+      <level height="812" preload="0" width="812" predecode="0"/>
+      <level height="406" preload="1" width="406" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="0" pan="0"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" fov="140" tilt="90" fovfisheye="360" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" heading="0" copyright="" info="" description="" comment="" source="" nodeid="node8" datetime="" latitude="" title="ROOF GARDEN" author="" tags="Recorrido_Vr" longitude=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="1" width="180">
+      <label textcolor="0x000000" background="1" height="20" borderalpha="1" border="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" backgroundalpha="1" wordwrap="1" borderradius="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1"/>
+      <hotspot fov="10" tilt="-11.1" use3D="0" url="{node4}" target="" pan="-114.54" description="" id="Point01" customimagewidth="30" customimage="media/maximizar_1-72.png" customimageheight="30" distance3D="171.451" skinid="ht_node" title="PASILLO PA"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomoutpause="1" zoomout="0" softedge="0" zoomafteroutfov="40" zoomspeed="2" blendtime="1" enabled="1" type="diptocolor" zoomin="0" delay="none" blendcolor="0x272727" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control contextfullscreen="1" lockedkeyboardzoom="0" sensitivity="8" invertwheel="0" contextvr="1" contextprojections="0" hideabout="1" rubberband="0" lockedmouse="0" simulatemass="1" lockedkeyboard="0" dblclickfullscreen="0" zoomcentercursor="1" lockedwheel="0" speedwheel="1" invertcontrol="1"/>
+  </panorama>
+  <masternode>
+    <userdata description="Recorrido Virtual" comment="" copyright="RazoColectivo" title="Casa chapalita" author="RazoColectivo" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map height="2700" floorplannorth="0" tileformat="jpg" index="0" bgcolor="rgba(255, 255, 255, 1)" id="PlantaBaja" crispedges="0" type="file" zoomlevels="1" transparent="0" title="Mapa" width="2700"/>
+</tour>
